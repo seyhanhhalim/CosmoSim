@@ -45,6 +45,9 @@ Then install the Python dependencies:
 python -m pip install -r requirements.txt
 ```
 
+For a fresh virtual environment and a short end-to-end check, see the
+[setup and smoke test](scripts/README.md#setup-and-smoke-test).
+
 Run the following stages from the repository root using the dedicated helper
 scripts. Each script spawns the required workflow jobs. Stages 2–5 log under
 `data/command_logs/`; the terminal stage (1) logs under

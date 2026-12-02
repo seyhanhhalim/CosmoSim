@@ -21,3 +21,6 @@ inputs/**/*.shx
 inputs/**/*.dbf
 inputs/**/*.prj
 inputs/**/*.cpg
+
+# Local Python environment
+/.venv/
