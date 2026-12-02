@@ -3,8 +3,8 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 venv_dir="${COSMOSIM_VENV:-.venv}"
 source "$venv_dir/bin/activate"
-smoke_dir=data/onboarding
-export XDG_CACHE_HOME="$PWD/$smoke_dir/cache"
+smoke_dir="$PWD/data/onboarding"
+export XDG_CACHE_HOME="$smoke_dir/cache"
 export MPLCONFIGDIR="$XDG_CACHE_HOME/matplotlib"
 export MPLBACKEND=Agg
 mkdir -p "$MPLCONFIGDIR" "$XDG_CACHE_HOME/fontconfig"
