@@ -1,7 +1,6 @@
 # Sum and Max beam rankings for Haiti
 
-This note follows *ANSR Lab 11_19*, slides 2–6. The experiment asks whether
-ranking feasible beams by total interference or by the worst existing
+The experiment asks whether ranking feasible beams by total interference or by the worst existing
 receiver produces a better final allocation.
 
 ## Shared allocation and RF feasibility
@@ -40,7 +39,7 @@ Take the first beam that passes the same resource, co-channel, and RF checks.
 Use the same cell traversal and candidate ordering rules for all policies.
 For equal scores, keep the first feasible candidate in that order.
 
-## Draft PR comment with pseudocode
+## pseudocode
 
 > Compare first-feasible, Max, and Sum on identical Haiti inputs. Keep the
 > active allocation fixed while scoring a request. Reserve a resource and
@@ -152,10 +151,3 @@ first-feasible. Sum admitted 80 more assignments and served 10 more cells
 than Max, with 14,472 fewer candidate evaluations. In the presentation's
 original run, Sum gained two assignments and served four fewer cells than
 Max. The coverage trade-off depends on the scenario and power model.
-
-## Review during the week of December 7, 2026
-
-- Confirm the original RF model inputs and exact request order used for the
-  presentation. Run first-feasible, Max, and Sum with those original inputs.
-- Review the trade-off between accepted assignments and served cells and
-  compare the modeled INR audits.
